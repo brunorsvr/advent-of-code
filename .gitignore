@@ -1,1 +1,11 @@
 .DS_Store
+
+# personal puzzle inputs (not redistributable)
+inputs/
+
+# rust
+target/
+
+# python / mojo
+.venv/
+__pycache__/

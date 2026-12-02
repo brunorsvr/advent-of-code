@@ -1,7 +1,7 @@
 use std::{collections::HashMap, env, fs};
 
 fn main() {
-    let path = env::args().nth(1).unwrap_or("inputs/day01.txt".into());
+    let path = env::args().nth(1).unwrap_or("../inputs/day01.txt".into());
     let input = fs::read_to_string(&path).expect("input file not found");
 
     let pairs = sorted_counts(&input);

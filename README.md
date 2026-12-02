@@ -8,8 +8,8 @@ one subfolder per language.
 | 2026 | [2026/rust](2026/rust) | [2026/mojo](2026/mojo) |
 
 Puzzle text and personal inputs are not included (the author asks people not to
-redistribute them). Put your own input in `inputs/dayNN.txt` inside each
-language folder.
+redistribute them). Put your own input in `2026/inputs/dayNN.txt`; both
+languages read from there.
 
 ## Running
 
